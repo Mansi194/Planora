@@ -27,7 +27,7 @@ export async function streamCelebrationAi(request: Request, input: AiRequest, ap
     system,
     prompt,
     abortSignal: request.signal,
-    maxRetries: 0,
+    maxRetries: 2,
     onError: ({ error }) => console.error("Celebration AI failed", error),
   });
 
