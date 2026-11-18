@@ -23,7 +23,7 @@ export async function streamCelebrationAi(request: Request, input: AiRequest, ap
 
   // 2. Stream using Gemini 2.5 Flash
   const result = streamText({
-    model: google("gemini-2.5-flash"),
+    model: google("gemini-3.8-flash"),
     system,
     prompt,
     abortSignal: request.signal,
